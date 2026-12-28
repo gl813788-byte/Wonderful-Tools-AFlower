@@ -1,0 +1,3 @@
+*.amproj binary
+*.xml text eol=lf
+*.md text eol=lf
